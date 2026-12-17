@@ -4,8 +4,8 @@ MVP de Análise de Dados e Boas Práticas da Pós-Graduação em Ciência de Dad
 
 ## Autor
 
-Guilherme Montenegro Banharo
-
+- Nome: Guilherme Montenegro Banharo
+- Matrícula: 4052026000491
 ## Objetivo do projeto
 
 Investigar a associação entre características demográficas, clínicas e comportamentais e a ocorrência de doença coronariana em dez anos, utilizando técnicas de análise exploratória e boas práticas de preparação dos dados.
