@@ -29,9 +29,9 @@ O conjunto de dados é proveniente do Framingham Heart Study e possui 4.238 regi
 - Definição do problema e das hipóteses.
 - Inspeção e avaliação da qualidade dos dados.
 - Análise exploratória e visualização dos dados.
-- Tratamento dos valores ausentes.
-- Avaliação e tratamento dos valores extremos.
-- Investigação e correção das inconsistências nas medidas de pressão arterial.
+- **D1:** Tratamento dos valores ausentes.
+- **D2:** Avaliação e tratamento dos valores extremos.
+- **D3:** Investigação e correção das inconsistências nas medidas de pressão arterial.
 - Validação da base final.
 - Respostas às hipóteses e conclusão.
 
